@@ -1,6 +1,6 @@
 # Smart Watch Comparison Dashboard — Power BI
 
-A comparison dashboard across Huawei, Samsung and Xiaomi smartwatches, built in Power BI from a raw Excel dataset.
+A (dynamic) comparison dashboard across Huawei, Samsung and Xiaomi smartwatches, built in Power BI from a raw Excel dataset.
 
 ## What it answers
 
@@ -35,6 +35,10 @@ Health feature accuracy by brand, and tracking coverage across basic monitoring,
 ## Data model and DAX
 
 The report is built on a related data model with DAX measures rather than a single flat table.
+
+## Data cleaning
+
+The source data went through a cleaning step before modelling, so the measures are built on consistent names, types and categories.
 
 ## Files
 
