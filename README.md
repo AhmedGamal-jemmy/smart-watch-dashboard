@@ -2,8 +2,6 @@
 
 A comparison dashboard across Huawei, Samsung and Xiaomi smartwatches, built in Power BI from a raw Excel dataset.
 
-![Smart Watch Dashboard](images/cover.png)
-
 ## What it answers
 
 - Which brand offers the most complete connectivity and wireless integration
@@ -40,5 +38,5 @@ The report is built on a related data model with DAX measures rather than a sing
 
 ## Files
 
-- `images/` — the four dashboard pages
+- `images/` — the three dashboard pages
 - `smart-watch-dashboard.pdf` — full export
