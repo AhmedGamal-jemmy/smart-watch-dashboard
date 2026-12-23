@@ -30,9 +30,13 @@ Health feature accuracy by brand, and tracking coverage across basic monitoring,
 
 ## Built with
 
-- **Power BI Desktop** — data model, DAX measures, report design
+- **Power BI Desktop** — data modelling, DAX measures, report design
 - **Excel** — source data
 - **Photoshop and Illustrator** — visual assets
+
+## Data model and DAX
+
+The report is built on a related data model with DAX measures rather than a single flat table.
 
 ## Files
 
